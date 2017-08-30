@@ -28,9 +28,10 @@ sudo apt-get install -y nodejs`
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/  
 
 
-## Setup Project
+# Setup Project
 1. Create a local folder for project `mkdir <myproject>` `cd <myproject>` 
 2. `git clone git@github.com:kirapythia/pythia-webclient.git`
 3. `git branch --set-upstream-to=origin/<remote branch> <local branch>`
-4. Open VS Code and click File>Open Folder... select <myproject>/pythia-webclient
+4. `npm install`
+5. Open VS Code and click File>Open Folder... select \<myproject\>/pythia-webclient
 
