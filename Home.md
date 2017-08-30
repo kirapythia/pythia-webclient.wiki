@@ -28,5 +28,8 @@ sudo apt-get install -y nodejs`
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/  
 
 
-## Clone Project
-1. 
+## Setup Project
+1. Create a local folder for project `mkdir <myprojects>` `cd <myproject>` git@github.com:kirapythia/pythia-webclient.git
+2. `git branch --set-upstream-to=origin/<remote branch> <local branch>`
+
+
