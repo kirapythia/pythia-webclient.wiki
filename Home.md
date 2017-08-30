@@ -30,8 +30,7 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 # Setup Project
 1. Create a local folder for project `mkdir <myproject>` `cd <myproject>` 
-2. `git clone git@github.com:kirapythia/pythia-webclient.git`
-3. `git branch --set-upstream-to=origin/<remote branch> <local branch>`
-4. `npm install`
-5. Open VS Code and click File>Open Folder... select \<myproject\>/pythia-webclient
+1. Clone Git repository `git clone git@github.com:kirapythia/pythia-webclient.git`
+1. `cd pythia-webclient ` and install project dependencies `npm install`
+1. Open VS Code and click File>Open Folder... select \<myproject\>/pythia-webclient
 
