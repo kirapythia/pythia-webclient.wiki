@@ -12,7 +12,7 @@ Follow [Github flow](https://guides.github.com/introduction/flow/).
 
     VS Code: Open Git-tab from the left pane and click +-icon either from changes header to add all changes or next to each file to add changes to individual files 
 
-1. Commit changes
+1. Commit changes. Write descriptive commit messages and use imperative mood.
     
     Terminal: `git commit -m <commit message>`
     VS Code: Add a commit message to the Message text box and click ✓-button above the text box
