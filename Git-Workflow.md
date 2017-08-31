@@ -1,6 +1,6 @@
 Follow [Github flow](https://guides.github.com/introduction/flow/).
 
-1. Create and checkout new feature branch 
+1. Create and checkout new feature branch. Please, follow name conventions when naming your branches (`<your initials/<descriptive branch name>`). 
 
     Terminal: `git checkout -b <branch name>` 
 
