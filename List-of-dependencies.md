@@ -34,6 +34,10 @@ https://redux-form.com/7.0.4/
 Little helper for handling classes in jsx
 https://github.com/JedWatson/classnames
 
+* **react-dropzone**
+Drag and drop component for React
+https://react-dropzone.js.org/
+
 * **font-awesome**
 Icon font and styles
 http://fontawesome.io/
