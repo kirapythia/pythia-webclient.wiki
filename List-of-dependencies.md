@@ -48,6 +48,10 @@ https://necolas.github.io/normalize.css/
 
 ## Development dependencies
 
+* **jest**
+Testing framework
+https://facebook.github.io/jest/
+
 * **enzyme**
 Helper for testing React views
 http://airbnb.io/enzyme/
