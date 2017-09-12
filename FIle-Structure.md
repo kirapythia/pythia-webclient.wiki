@@ -25,5 +25,5 @@ Common utility functions are located in `src/utils`
 Common constants are located in `src/constants`.
 
 ### Other
-All functionality without components are located in `src` root.
+All functionality without components are located in `src` root in corresponding subfolders.
 
