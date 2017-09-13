@@ -52,6 +52,10 @@ https://necolas.github.io/normalize.css/
 
 ## Development dependencies
 
+* **create-react-app**
+Application bootstrapping
+https://github.com/facebookincubator/create-react-app
+
 * **jest**
 Testing framework
 https://facebook.github.io/jest/
