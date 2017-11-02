@@ -30,6 +30,10 @@ https://github.com/FormidableLabs/redux-little-router
 Redux form handling (reducer and actions):
 https://redux-form.com/7.0.4/
 
+* **ramda**
+Functional utility library
+http://ramdajs.com/
+
 * **classnames**
 Little helper for handling classes in jsx
 https://github.com/JedWatson/classnames
@@ -42,13 +46,9 @@ https://react-dropzone.js.org/
 Icon font and styles
 http://fontawesome.io/
 
-* **milligram**
+* **skeleton**
 Minimal CSS framework 
-http://milligram.io/
-
-* **normalize.css**
-CSS reset file
-https://necolas.github.io/normalize.css/
+http://getskeleton.com/
 
 ## Development dependencies
 
